@@ -1,0 +1,40 @@
+[
+  {
+    "id": "L1",
+    "name": "Main office",
+    "type": "office",
+    "hours": "Saturday–Thursday, 08:00–17:00",
+    "address": "Road 1, Hargeisa"
+  },
+  {
+    "id": "L2",
+    "name": "Central warehouse",
+    "type": "warehouse",
+    "hours": "08:00–18:00",
+    "address": "Industrial Area, Main Road, Hargeisa"
+  },
+  {
+    "id": "L3",
+    "name": "Other collection point",
+    "type": "other",
+    "hours": "Ask staff"
+  },
+  {
+    "id": "TEST-L1",
+    "name": "Demo Main Office",
+    "type": "office",
+    "hours": "Saturday–Thursday, 08:00–17:00"
+  },
+  {
+    "id": "TEST-L2",
+    "name": "Demo North Office",
+    "type": "office",
+    "hours": "Saturday–Thursday, 09:00–18:00"
+  },
+  {
+    "id": "TEST-L3",
+    "name": "Demo Central Warehouse",
+    "type": "warehouse",
+    "hours": "08:00–18:00"
+  }
+]

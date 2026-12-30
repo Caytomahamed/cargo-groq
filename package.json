@@ -1,0 +1,36 @@
+{
+  "name": "cargo-agent",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node start.mjs",
+    "dashboard": "next dev --hostname 127.0.0.1",
+    "build": "next build",
+    "dashboard:legacy": "node --experimental-strip-types dashboard.ts",
+    "test": "node --experimental-strip-types --test tests/dashboard.test.ts tests/actions.test.ts tests/arrivals.test.ts tests/workflow.test.ts tests/demo.test.ts tests/driver-selection.test.ts tests/combined-delivery.test.ts tests/payments.test.ts tests/ai-answer-errors.test.ts tests/driver-stats.test.ts tests/staff-assistant.test.ts tests/delivery-flow.test.ts",
+    "typecheck": "tsc --noEmit",
+    "seed:demo": "node --experimental-strip-types agent/seed-demo.ts",
+    "seed:flow": "node --experimental-strip-types agent/seed-flow.ts"
+  },
+  "dependencies": {
+    "@ai-sdk/groq": "^4.0.102",
+    "@fontsource-variable/inter": "^6.0.1",
+    "@fontsource/jetbrains-mono": "^6.0.1",
+    "@openrouter/ai-sdk-provider": "^3.1.0",
+    "ai": "^7.1.21",
+    "next": "^16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-markdown": "^10.1.0",
+    "remark-gfm": "^4.0.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "typescript": "^7.1.2"
+  },
+  "engines": {
+    "node": ">=22.18"
+  }
+}
